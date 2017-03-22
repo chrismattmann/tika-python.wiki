@@ -1,11 +1,10 @@
-hey @sebgoa so this works fine.
 
 ## Start the Tika server with Classpath pointing to your language keys
 
 ## Use Tika-Python
 
 ```bash
-LMC-053601:tika1.15 mattmann$ java -cp ./language-keys:tika-server/target/tika-server-1.15-SNAPSHOT.jar org.apache.tika.server.TikaServerCli
+$ java -cp ./language-keys:tika-server/target/tika-server-1.15-SNAPSHOT.jar org.apache.tika.server.TikaServerCli
 Mar 21, 2017 9:17:19 PM org.apache.tika.parser.image.ImageParser <clinit>
 WARNING: JBIG2ImageReader not loaded. jbig2 files will be ignored
 Mar 21, 2017 9:17:19 PM org.apache.tika.server.TikaServerCli main
